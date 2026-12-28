@@ -1,0 +1,8 @@
+[package]
+name = "bench-cpui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+cpui = "0.4"
